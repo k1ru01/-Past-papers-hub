@@ -3,84 +3,167 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PastPapers Hub | O/L & A/L Past Papers & Marking Schemes</title>
+  <title>PastPapers Hub | Sri Lanka O/L &amp; A/L Past Papers</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg-orb orb-1" aria-hidden="true"></div>
-  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="ambient ambient-1" aria-hidden="true"></div>
+  <div class="ambient ambient-2" aria-hidden="true"></div>
 
-  <header class="hero">
-    <nav class="nav">
-      <div class="brand">
-        <span class="brand-dot"></span>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <span class="logo-mark">P</span>
         <span>PastPapers Hub</span>
-      </div>
-      <span class="badge">Sri Lanka O/L &amp; A/L</span>
-    </nav>
-
-    <div class="hero-content reveal">
-      <p class="eyebrow">Smart Exam Prep • Zero Clutter</p>
-      <h1>Stop searching ten sites. <span>Master every paper in one place.</span></h1>
-      <p class="subtitle">
-        Verified G.C.E. O/L &amp; A/L past papers and marking schemes across Tamil, Sinhala, and English mediums — built for late-night revision and rank-level speed.
-      </p>
-
-      <div class="hero-cta">
-        <a href="#papers-section" class="btn-primary">Browse Papers Now</a>
-        <span class="cta-note">Instant Google Drive PDF access</span>
-      </div>
-
-      <div class="stats">
-        <div class="stat-card">
-          <strong class="stat-num" data-target="120">0+</strong>
-          <span>Curated Papers</span>
-        </div>
-        <div class="stat-card">
-          <strong class="stat-num" data-target="3">0</strong>
-          <span>Language Mediums</span>
-        </div>
-        <div class="stat-card">
-          <strong class="stat-num" data-target="100">0%</strong>
-          <span>Free Student Access</span>
-        </div>
-      </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Why Us</a>
+        <a href="#papers-section">Papers</a>
+        <a href="#papers-section" class="nav-cta">Explore Now</a>
+      </nav>
     </div>
   </header>
 
-  <main id="papers-section" class="container">
-    <section class="filter-panel reveal">
-      <div class="filter-head">
-        <h2>Find Your Paper</h2>
-        <p id="resultCount">Showing papers</p>
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <span class="pill-badge">Built for Sri Lankan O/L &amp; A/L Students</span>
+        <h1>Revision starts fast when <span>every paper lives here.</span></h1>
+        <p class="hero-sub">
+          Cleanly organized G.C.E. A/L &amp; O/L past papers and marking schemes in Tamil, Sinhala, and English mediums. Zero popups, instant Drive preview.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#papers-section" class="btn-primary">Browse Past Papers</a>
+          <a href="#features" class="btn-ghost">How it works</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div><strong>2018–2026</strong><span>Exam Years</span></div>
+          <div><strong>3 Mediums</strong><span>Tamil • Sinhala • English</span></div>
+          <div><strong>100% Free</strong><span>No Sign-up Needed</span></div>
+        </div>
       </div>
 
-      <div class="filters">
-        <select id="examFilter" aria-label="Filter by exam">
-          <option value="all">All Exams (A/L &amp; O/L)</option>
-          <option value="A/L">G.C.E. A/L</option>
-          <option value="O/L">G.C.E. O/L</option>
-        </select>
-
-        <select id="mediumFilter" aria-label="Filter by medium">
-          <option value="all">All Mediums</option>
-          <option value="Tamil">Tamil Medium</option>
-          <option value="Sinhala">Sinhala Medium</option>
-          <option value="English">English Medium</option>
-        </select>
-
-        <input type="text" id="searchInput" placeholder="Search Combined Maths, ICT, ETECH, 2024...">
+      <!-- Bento Preview Card -->
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="mock-window">
+          <div class="mock-bar">
+            <span></span><span></span><span></span>
+            <p>pastpapershub.work.gb</p>
+          </div>
+          <div class="mock-body">
+            <div class="mock-chip-row">
+              <span class="mock-chip active">A/L</span>
+              <span class="mock-chip">O/L</span>
+              <span class="mock-chip">Tamil</span>
+            </div>
+            <div class="mock-item">
+              <div>
+                <strong>2024 Combined Mathematics</strong>
+                <small>Paper I &amp; II + Marking Scheme</small>
+              </div>
+              <span class="mock-tag">PDF</span>
+            </div>
+            <div class="mock-item">
+              <div>
+                <strong>2024 Engineering Tech (ETECH)</strong>
+                <small>Tamil Medium • Verified</small>
+              </div>
+              <span class="mock-tag green">Ready</span>
+            </div>
+            <div class="mock-item">
+              <div>
+                <strong>2024 ICT</strong>
+                <small>English Medium • MCQ &amp; Essay</small>
+              </div>
+              <span class="mock-tag">PDF</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="papersList" class="papers-grid" aria-live="polite"></section>
+    <!-- Bento Features -->
+    <section id="features" class="features-section reveal">
+      <div class="section-head">
+        <span class="eyebrow">Why Students Love It</span>
+        <h2>Designed for focus, not distractions.</h2>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card wide">
+          <span class="bento-icon">⚡</span>
+          <h3>Instant Subject &amp; Year Filter</h3>
+          <p>Switch between A/L and O/L, pick your medium, and find the exact paper in under two seconds.</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon">📄</span>
+          <h3>Paper + Marking Together</h3>
+          <p>No hunting for separate marking scheme links — both buttons sit side by side on every card.</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon">📱</span>
+          <h3>Mobile-First Speed</h3>
+          <p>Lightweight code built to load smoothly even on slow mobile data before exam day.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Papers Section -->
+    <section id="papers-section" class="papers-section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Past Papers Library</span>
+        <h2>Find Your Paper</h2>
+        <p id="resultCount" class="result-count">Showing all papers</p>
+      </div>
+
+      <div class="control-bar reveal">
+        <div class="quick-pills" role="group" aria-label="Quick exam filter">
+          <button class="pill active" data-exam="all">All</button>
+          <button class="pill" data-exam="A/L">A/L</button>
+          <button class="pill" data-exam="O/L">O/L</button>
+        </div>
+
+        <div class="control-inputs">
+          <select id="mediumFilter" aria-label="Filter by medium">
+            <option value="all">All Mediums</option>
+            <option value="Tamil">Tamil Medium</option>
+            <option value="Sinhala">Sinhala Medium</option>
+            <option value="English">English Medium</option>
+          </select>
+          <input type="search" id="searchInput" placeholder="Search subject or year (e.g. Maths, 2024)...">
+        </div>
+      </div>
+
+      <div id="papersList" class="papers-grid" aria-live="polite"></div>
+    </section>
   </main>
 
+  <!-- Built-in Modal Preview -->
+  <div id="previewModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalCloseBg"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span id="modalMeta" class="modal-meta">A/L • 2024</span>
+          <h3 id="modalTitle">Paper Preview</h3>
+        </div>
+        <button id="modalCloseBtn" class="modal-close" aria-label="Close preview">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot">
+        <a id="modalExternal" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">Open in Google Drive</a>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer">
-    <p><strong>PastPapers Hub</strong> — Built to help Sri Lankan students walk into the exam hall calm and ready.</p>
+    <p><strong>PastPapers Hub</strong> — Crafted for Sri Lankan students aiming higher every exam.</p>
   </footer>
 
   <script src="script.js"></script>
